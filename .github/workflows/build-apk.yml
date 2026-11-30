@@ -1,0 +1,11 @@
+build.gradle
+settings.gradle
+gradle.properties
+LEIA-ME.txt
+.github/workflows/build-apk.yml
+app/build.gradle
+app/src/main/AndroidManifest.xml
+app/src/main/java/br/com/compraccomclique/autovideo/MainActivity.java
+app/src/main/assets/index.html
+app/src/main/res/...
+docs/RELATORIO-TESTES.md
