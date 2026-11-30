@@ -1,0 +1,18 @@
+AUTOVÍDEO AFILIADO 3.0 — PROJETO ANDROID
+
+ARQUIVOS PRINCIPAIS
+- app/src/main/assets/index.html: o aplicativo.
+- app/src/main/java/.../MainActivity.java: WebView e ponte nativa.
+- apps-script/Code.gs: API da planilha (uma cópia por plataforma).
+- docs/CONECTAR-IA.md: como ligar Claude, ChatGPT e Gemini.
+- docs/RELATORIO-TESTES.md: o que foi testado e o que falta testar.
+
+COMPILAR PELO GITHUB (sem computador)
+1. Crie um repositório e envie todos os arquivos para a raiz, incluindo a pasta .github.
+2. Actions > Compilar APK Android > Run workflow.
+3. Baixe o artefato AutoVideo-Afiliado-3.0-debug (contém app-debug.apk).
+
+COMPILAR NO ANDROID STUDIO
+Abra a pasta que contém settings.gradle e aguarde a sincronização. Build > Build APK(s).
+
+Observação: é um APK de teste (debug), não assinado para publicação.
